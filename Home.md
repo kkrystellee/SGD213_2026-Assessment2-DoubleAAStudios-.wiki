@@ -1,6 +1,6 @@
-# Welcome to the SGD213_Task-2-Wiki-Template wiki!
+#SGD213 Client Requirements Specification
 
-# Introduction
+## Introduction
 The wiki...
 
 ## A project by Double AA Studios
