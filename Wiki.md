@@ -1,7 +1,9 @@
 # SGD213 Client Requirements Specification
 
 ## Introduction
-The wiki...
+This wiki discusses the client requirements for the FPS template project.
+This project is being completed by Double AA Studios for Daniell.
+The handover date for the project is the 10th of May 2026.
 
 ## A project by Double AA Studios
 
