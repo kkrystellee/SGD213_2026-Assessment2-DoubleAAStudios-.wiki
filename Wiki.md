@@ -12,5 +12,7 @@ The handover date for the project is the 10th of May 2026.
 | Alex Kozub     |               | 
 | Mathew Oliver  |               |
 | Krystelle Maker| 1180272       |
+
 ...
+
 # [Project Proposal](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/wiki/Project-Overview)
