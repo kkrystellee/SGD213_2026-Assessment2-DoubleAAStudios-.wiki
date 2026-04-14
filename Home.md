@@ -4,5 +4,5 @@ The project will be developed by Double AA Studios for a prototype.
 
 
 Double AA Studios
-
+![alt](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/TRIPLE-AA-STUDIOS-LOGO.png)
 The Team
