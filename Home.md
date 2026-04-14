@@ -8,8 +8,13 @@ The project will be developed by Double AA Studios for a prototype.
 
 **The Team**
 
-1184541 - Alex Kozub
-- Krystelle Maker
-- Mathew Oliver
+Name: Alex Kozub
+Student ID: 1184541
+
+Name: Krystelle Maker
+Student ID:
+
+Name: Mathew Oliver
+Student ID:
 
 
