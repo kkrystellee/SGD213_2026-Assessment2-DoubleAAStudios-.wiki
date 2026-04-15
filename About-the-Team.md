@@ -11,6 +11,9 @@
 ***
 
 ## Our Ideals
+* Work collaboratively 
+* Provide and respond to constructive feedback
+* Communicate consistently 
 
 ## Location
 * We are a development team working on the Sunshine Coast, Queensland, Australia.
