@@ -28,3 +28,9 @@ The final project will be handed over to the client before the deadline of the E
 * 
 
 ## Milestones
+
+| Phase | Date| 
+| -------------  |:-------------:| 
+| Phase 1 - Begin client specification document     | 08/04/2026 | 
+| Phase 2 - Continue working on it  | 15/04/2026 |
+| Phase 3 | -- |
