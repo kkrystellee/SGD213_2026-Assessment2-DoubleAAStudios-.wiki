@@ -5,7 +5,7 @@
 | Name           | Student Number| 
 | -------------  |:-------------:| 
 | Alex Kozub     |               | 
-| Mathew Oliver  |               |
+| Mathew Oliver  | 1191727       |
 | Krystelle Maker| 1180272       |
 
 ***
