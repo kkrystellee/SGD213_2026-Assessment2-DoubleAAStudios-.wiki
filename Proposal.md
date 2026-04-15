@@ -4,9 +4,10 @@
 ## Description
 
 ## Begin Date
+The work will begin after acceptance and feedback is received from the client after submission before EOD 10/05/2026
 
 ## End Date
-
+The final project will be handed over to the client before the deadline of the EOD 07/06/2026
 ## Brief
 
 ## Communication
