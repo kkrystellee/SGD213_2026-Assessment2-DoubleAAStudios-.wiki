@@ -9,3 +9,17 @@
 | Krystelle Maker| k_m276@student.usc.edu.au |
 
 ***
+
+## Our Ideals
+
+## Location
+* We are a development team working on the Sunshine Coast, Queensland, Australia.
+* Primarily meeting at UniSC Sunshine Coast Campus.
+ 
+## Our Expertise 
+* Coding experience in C++, C#, Python and Java.
+* Animation experience 
+* Experience in working for clients towards specific game development goals 
+
+## Working Model
+* Our online collaboration platforms included GitHub, Discord, Outlook and Canvas 
