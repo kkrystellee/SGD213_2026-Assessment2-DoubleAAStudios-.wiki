@@ -1,7 +1,9 @@
 # SDG213 Client Requirement Specification
 This wiki page will detail and discuss the client requirements for the FPS Template project. 
 
-The project will be developed by Double AA Studios.
+The project will be developed by Double AA Studios for Daniell.
+
+The handover date for the project is the 10th of May 2026.
 
 ## Double AA Studios
 
@@ -14,7 +16,7 @@ The project will be developed by Double AA Studios.
 | Name | Student ID |
 | -------- | -------- |
 | Alex Kozub | 1184541 |
-| Krystelle Maker |  |
+| Krystelle Maker | 1180272 |
 | Mathew Oliver | 1191727 |
 
 
