@@ -33,4 +33,9 @@ The final project will be handed over to the client before the deadline of the E
 | -------------  |:-------------:| 
 | Phase 1 - Begin client specification document     | 08/04/2026 | 
 | Phase 2 - Continue working on it  | 15/04/2026 |
-| Phase 3 | -- |
+| Phase 3 - Present document to client | 10/05/2026 |
+| Phase 4 - Client Acceptance | 17/05/2026 |
+| Phase 5 | Begin work on prototype |
+| Phase 6 - Prototype presented to client | 07/06/2026 |
+
+
