@@ -2,10 +2,10 @@
 
 ## A project by Double AA Studios development group:
 
-| Name           | Student Number| 
+| Name           | Email | 
 | -------------  |:-------------:| 
-| Alex Kozub     |               | 
-| Mathew Oliver  | 1191727       |
-| Krystelle Maker| 1180272       |
+| Alex Kozub     | aak013@student.usc.edu.au | 
+| Mathew Oliver  | mdo004@student.usc.edu.au |
+| Krystelle Maker| k_m276@student.usc.edu.au |
 
 ***
