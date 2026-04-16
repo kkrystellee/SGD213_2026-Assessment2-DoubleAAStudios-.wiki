@@ -13,7 +13,7 @@ The final project will be handed over to the client before the deadline of the E
 ## Brief
 
 ## Communication
-Main communication channels are Discord for team messaging, feedback and sharing progress. Email for communication with the client. 
+Main communication channels are Discord for team messaging, feedback and sharing progress. Communication with the client is managed through email. 
 
 ## Constraints
 
