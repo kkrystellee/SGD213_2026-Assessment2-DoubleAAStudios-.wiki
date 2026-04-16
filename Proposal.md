@@ -3,7 +3,7 @@
 Boomer shooter prototype 
 
 ## Description
-A fast-paced single player FPS that incorporates killing 
+A fast-paced single player FPS that incorporates a fast-paced movement, multiple unique weapons to switch to, and hostile NPCs to fight against! 
 
 ## Begin Date
 The work will begin after acceptance and feedback is received from the client after submission before EOD 10/05/2026.
@@ -13,6 +13,7 @@ The final project will be handed over to the client before the deadline of the E
 ## Brief
 
 ## Communication
+Main communication channels are Discord for team messaging, feedback and sharing progress. Email for communication with the client. 
 
 ## Constraints
 
