@@ -4,25 +4,15 @@
 
 ### The Team
 
-| Name | Student ID |
-| -------- | -------- |
-| Alex Kozub | 1184541 |
-| Krystelle Maker | 1180272 |
-| Mathew Oliver | 1191727 |
+| Name | Student ID | Email |
+| -------- | -------- | -------- | 
+| Alex Kozub | 1184541 | aak013@student.usc.edu.au |
+| Krystelle Maker | 1180272 | mdo004@student.usc.edu.au |
+| Mathew Oliver | 1191727 | k_m276@student.usc.edu.au |
 
 
-
-# About the Team
 
 ## A project by Double AA Studios development group:
-
-| Name           | Email | 
-| -------------  |:-------------:| 
-| Alex Kozub     | aak013@student.usc.edu.au | 
-| Mathew Oliver  | mdo004@student.usc.edu.au |
-| Krystelle Maker| k_m276@student.usc.edu.au |
-
-***
 
 ## Our Ideals
 * Work collaboratively 
@@ -37,6 +27,3 @@
 * Coding experience in C++, C#, Python and Java.
 * Animation experience 
 * Experience in working for clients towards specific game development goals 
-
-## Working Model
-* Our online collaboration platforms included GitHub, Discord, Outlook and Canvas 
