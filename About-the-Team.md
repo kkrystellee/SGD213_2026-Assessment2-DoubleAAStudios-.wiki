@@ -1,3 +1,17 @@
+## Double AA Studios
+
+![alt](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/DOUBLE-AA-STUDIOS-LOGO.png)
+
+### The Team
+
+| Name | Student ID |
+| -------- | -------- |
+| Alex Kozub | 1184541 |
+| Krystelle Maker | 1180272 |
+| Mathew Oliver | 1191727 |
+
+
+
 # About the Team
 
 ## A project by Double AA Studios development group:
