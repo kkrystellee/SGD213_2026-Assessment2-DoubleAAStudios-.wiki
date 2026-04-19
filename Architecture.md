@@ -1,5 +1,3 @@
-# Game Architecture Options
-
 ## Summary
 
 ## Architecture Consideration
