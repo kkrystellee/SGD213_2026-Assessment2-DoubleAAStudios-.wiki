@@ -3,7 +3,7 @@
 Boomer FPS prototype 
 
 ## Description
-A fast‑paced single‑player FPS built around adrenaline‑driven PvE combat. The game is designed as an open‑ended experience, giving minimal guidance while giving the player full control to experiment with different playstyles. Players can take advantage of high‑speed movement, switch between multiple unique weapons, and engage in constant combat against hostile NPCs across various arenas.
+A fast‑paced single‑player FPS built around adrenaline‑driven PvE combat. The game is designed as an open‑ended experience, giving minimal guidance while giving the player full control to experiment with different playstyles. Players can take advantage of high‑speed movement, switch between multiple unique weapons, and engage in constant combat against hostile NPCs across various levels.
 
 ## Begin Date
 The work will begin after acceptance and feedback is received from the client after submission before EOD 10/05/2026.
