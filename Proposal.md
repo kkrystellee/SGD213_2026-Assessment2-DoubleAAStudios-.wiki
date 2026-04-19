@@ -6,11 +6,10 @@ Boomer FPS prototype
 A fast‑paced single‑player FPS built around adrenaline‑driven PvE combat. The game is designed as an open‑ended experience, giving minimal guidance while giving the player full control to experiment with different playstyles. Players can take advantage of high‑speed movement, switch between multiple unique weapons, and engage in constant combat against hostile NPCs across various levels.
 
 ## Begin Date
-Work will commence once we receive the client’s acceptance and feedback following the submission due by the end of day on 10/05/2026.
+Work will commence once we receive the client’s acceptance and feedback by 10/05/2026.
 
 ## End Date
-The final project will be completed and handed over to the client before the end of day on 07/06/2026.
-## Brief
+The final project will be completed and handed over to the client by 07/06/2026.
 
 ## Communication
 Discord will be used for team communication including messaging, feedback and sharing progress. Communication with the client will be managed through Outlook. 
