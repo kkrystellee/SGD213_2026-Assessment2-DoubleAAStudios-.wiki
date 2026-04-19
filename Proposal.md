@@ -15,8 +15,6 @@ The final project will be completed and handed over to the client before the end
 ## Communication
 Discord will be used for team communication including messaging, feedback and sharing progress. Communication with the client will be managed through Outlook. 
 
-## Constraints
-
 ## Project Game Justifications
 
 ## Statement of Works
