@@ -1,23 +1,24 @@
 
 
-# SDG213 Client Requirement Specification
 This wiki page will detail and discuss the client requirements for the FPS Template project. 
 
 The project will be developed by Double AA Studios for Daniell.
 
 The handover date for the project is the 10th of May 2026.
 
-## Double AA Studios
+# About the Client
 
-![alt](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/DOUBLE-AA-STUDIOS-LOGO.png)
+## Contract Information
 
+Our client (Daniell) is looking for a FPS template with enemy AI's that walk around and looks at the player when in range. The character needs to have 2 guns they can change, a grenade and movement.
+The client specified the style be similar to:
+* "Doom, Halo 1-2, Quake, or Duke Nukem-style FPS."
 
+## Intentions
 
-### The Team
-
-| Name | Student ID |
-| -------- | -------- |
-| Alex Kozub | 1184541 |
-| Krystelle Maker | 1180272 |
-| Mathew Oliver | 1191727 |
+The client wants the game to:
+* Have basic enemy AI's
+* Movement and shooting mechanics
+* Proposal delivered by 10/05/2026
+* Prototype completed by the 07/06/2026
 
