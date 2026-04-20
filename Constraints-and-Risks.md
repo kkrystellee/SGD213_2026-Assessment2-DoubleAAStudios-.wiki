@@ -7,22 +7,23 @@
 
 
 ## Risk Identification and Risk Management 
-The potential risks that may arise during the development of the project have been listed along with solutions to reduce or omit it:
+The potential risks that may arise during the development of the project have been listed along with solutions to reduce or mitigate them:
+
 * Delays in development due to time constraints 
 
 Create a clear development schedule and monitor group members progress regularly 
 * Bugs or errors affecting functionality
 
-Test the game frequently to avoid and identify bugs early
+Test the game frequently to identify and fix bugs early
 * Team member reduced availability 
 
-Maintain clear communication through Discord and regular meetings
+Maintain clear communication through Discord and hold regular meetings
 * Loss or corruption of files
 
 Back up project files using version control such as GitHub
 * Performance issues
 
-UH
+Use University devices if required
 * Scope creep
 
 Prioritise all core gameplay features the client expects before adding additional features 
