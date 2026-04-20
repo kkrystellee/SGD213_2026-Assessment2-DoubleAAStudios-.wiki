@@ -24,12 +24,12 @@ The communication between the studio and the client are as below:
 _We would like to eventually expand the weapon selection to 8 weapons at a later date. Although, we'd love to have the potential to expand that even further._
 
 * Studio: In addition to this, did you want the grenades to be apart of the gun system or a separate system with its own key binds.
+
 _The grenade will have a dedicated input when throwing one._
 
 * Studio: We would also like to confirm whether you would like additional movement mechanics such as crouching, sprinting or jumping implemented?
 
-_Similar movements to Halo: Combat Evolved. That would include crouching, sprinting, and jumping. 
-_
+_Similar movements to Halo: Combat Evolved. That would include crouching, sprinting, and jumping._
 
 * Studio: Finally, we were hoping you could please confirm what platform you would like the FPS template to run on (PC, console, or phone)?
 
