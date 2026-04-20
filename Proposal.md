@@ -1,4 +1,3 @@
-# 
 ## Project Name
 **Boomer FPS prototype**
 
@@ -38,12 +37,13 @@ _Ideally, I'd like this to be packaged for PC only at this point._
 
 ## Project Game-play Justifications
 
-## Statement of Works
 
+
+## Statement of Works
 ### Requirements
 * Full functional FPS template supplied to client by deadline (07/06/2026) using Unity 2022.3 LTS
-⋅⋅⋅⋅* Basic enemy Ais and player with movement and shooting mechanics
-⋅⋅⋅⋅* Shooting mechanics and weapon system that allows for 8 weapons with the option to expand later on
+* Basic enemy Ais and player with movement and shooting mechanics
+* Shooting mechanics and weapon system that allows for 8 weapons with the option to expand later on
 * Style similar to Doom, Halo 1-2, Quake, or Duke Nukem-style FPS.
 * Dedicated grenade input 
 * Packaged for PC
@@ -65,6 +65,7 @@ _Ideally, I'd like this to be packaged for PC only at this point._
 * Functionality and design will be at the description of the studio with input from client
 * Required software will be accessible during development 
 * The clients specifications will not change to ensure no scope creep
+
 
 ## Milestones
 
