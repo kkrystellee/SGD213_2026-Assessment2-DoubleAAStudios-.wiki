@@ -1,7 +1,6 @@
 ## Double AA Studios
 
 ![alt](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/DOUBLE-AA-STUDIOS-LOGO.png)
-
 ### The Team
 
 | Name | Student ID | Email |
@@ -9,7 +8,6 @@
 | Alex Kozub | 1184541 | aak013@student.usc.edu.au |
 | Krystelle Maker | 1180272 | mdo004@student.usc.edu.au |
 | Mathew Oliver | 1191727 | k_m276@student.usc.edu.au |
-
 
 
 ## A project by Double AA Studios development group:
