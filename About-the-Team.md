@@ -1,4 +1,4 @@
-## Double AA Studios
+# Double AA Studios
 
 ![alt](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/DOUBLE-AA-STUDIOS-LOGO.png)
 ### The Team
@@ -10,7 +10,7 @@
 | Mathew Oliver | 1191727 | k_m276@student.usc.edu.au |
 
 
-## A project by Double AA Studios development group:
+# A project by Double AA Studios development group:
 
 ## Our Ideals
 * Work collaboratively 
