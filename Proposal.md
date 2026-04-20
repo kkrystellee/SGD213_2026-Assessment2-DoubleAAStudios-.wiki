@@ -12,7 +12,23 @@ Work will commence once we receive the client’s acceptance and feedback by 10/
 The final project will be completed and handed over to the client by 07/06/2026.
 
 ## Communication
-Discord will be used for team communication including messaging, feedback and sharing progress. Communication with the client will be managed through Outlook. 
+Discord will be used for team communication including messaging, feedback and sharing progress. 
+
+Communication with the client will be managed through Outlook. 
+
+Before commencing the project, we wanted to confirm some of the clients requirements and expectations to ensure the final product meets their needs.
+
+The communication between the studio and the client are as below:
+* Studio: I know you mentioned wanting the player character to be able to swap between two weapons. Would you be open to adding more weapons in the future that the player could collect or hold in their inventory?
+_We would like to eventually expand the weapon selection to 8 weapons at a later date. Although, we'd love to have the potential to expand that even further._
+* Studio: In addition to this, did you want the grenades to be apart of the gun system or a separate system with its own key binds.
+_The grenade will have a dedicated input when throwing one._
+* Studio: We would also like to confirm whether you would like additional movement mechanics such as crouching, sprinting or jumping implemented?
+_Similar movements to Halo: Combat Evolved. That would include crouching, sprinting, and jumping. 
+_
+* Studio: Finally, we were hoping you could please confirm what platform you would like the FPS template to run on (PC, console, or phone)?
+_Ideally, I'd like this to be packaged for PC only at this point._
+
 
 ## Project Game Justifications
 
