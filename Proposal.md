@@ -35,7 +35,7 @@ Discord will be used for team communication including messaging, feedback and sh
 | Phase 2 - Continue working on it  | 15/04/2026 |
 | Phase 3 - Present document to client | 10/05/2026 |
 | Phase 4 - Client Acceptance | 17/05/2026 |
-| Phase 5 | Begin work on prototype |
+| Phase 5  Begin work on prototype |
 | Phase 6 - Prototype presented to client | 07/06/2026 |
 
 
