@@ -9,6 +9,7 @@ The handover date for the project is the 10th of May 2026.
 # About the Client
 Our client (Daniell) is looking for a FPS template with enemy AI's that walk around and looks at the player when in range. The character needs to have 2 guns they can change, a grenade and movement.
 The client specified the style be similar to:
+
  _"Doom, Halo 1-2, Quake, or Duke Nukem-style FPS."_
 
 ## Intentions
