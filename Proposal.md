@@ -41,17 +41,18 @@ _Ideally, I'd like this to be packaged for PC only at this point._
 ## Statement of Works
 
 ### Requirements
-*
-* 
-* 
-* 
-* 
+* Full functional FPS template supplied to client by deadline (07/06/2026)
+⋅⋅⋅⋅* Basic enemy Ais and player with movement and shooting mechanics
+⋅⋅⋅⋅* Shooting mechanics and weapon system that allows for 8 weapons with the option to expand later on
+* Style similar to Doom, Halo 1-2, Quake, or Duke Nukem-style FPS.
+* Dedicated grenade input 
+* Packaged for PC
 
 
 ### Expectations
-* 
-* 
-* 
+* Game follows all client expectations 
+* Low hardware requirements 
+* Suitable for teenagers and adults
 * 
 * 
 * 
