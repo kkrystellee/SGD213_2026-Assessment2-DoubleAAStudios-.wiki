@@ -1,6 +1,6 @@
 # 
 ## Project Name
-****Boomer FPS prototype 
+**Boomer FPS prototype**
 
 ## Description
 A fast‑paced single‑player FPS built around adrenaline‑driven PvE combat. The game is designed as an open‑ended experience, giving minimal guidance while giving the player full control to experiment with different playstyles. Players can take advantage of high‑speed movement, switch between multiple unique weapons, and engage in constant combat against hostile NPCs across various levels.
@@ -41,32 +41,30 @@ _Ideally, I'd like this to be packaged for PC only at this point._
 ## Statement of Works
 
 ### Requirements
-* Full functional FPS template supplied to client by deadline (07/06/2026)
+* Full functional FPS template supplied to client by deadline (07/06/2026) using Unity 2022.3 LTS
 ⋅⋅⋅⋅* Basic enemy Ais and player with movement and shooting mechanics
 ⋅⋅⋅⋅* Shooting mechanics and weapon system that allows for 8 weapons with the option to expand later on
 * Style similar to Doom, Halo 1-2, Quake, or Duke Nukem-style FPS.
 * Dedicated grenade input 
 * Packaged for PC
+* Game will be designed with target audience in mind 
+* Client communication will be consistent and professional 
+* All assets used in the project will be royalty free or properly licensed 
 
 
 ### Expectations
 * Game follows all client expectations 
 * Low hardware requirements 
 * Suitable for teenagers and adults
-* 
-* 
-* 
+* Sound effects will be added
+* User interface (UI) will include health, ammo count and main pause menu
+* The game will be handed over with no bugs and run smoothly 
 
 
 ### Assumptions
-* 
-* 
-* 
-* 
-* 
-* 
-
-
+* Functionality and design will be at the description of the studio with input from client
+* Required software will be accessible during development 
+* The clients specifications will not change to ensure no scope creep
 
 ## Milestones
 
