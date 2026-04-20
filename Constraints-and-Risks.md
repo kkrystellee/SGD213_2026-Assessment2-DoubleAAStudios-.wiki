@@ -1,4 +1,5 @@
 ## Constraints
+The constraints for the project have been listed below:
 * Built for PC platform specifically
 * Game design must follow a similar style to Doom, Halo 1-2, Quake, or Duke Nukem-style FPS
 * Development must be completed within the allocated time frame 
