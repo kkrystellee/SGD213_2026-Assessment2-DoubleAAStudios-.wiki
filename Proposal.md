@@ -36,18 +36,36 @@ _Similar movements to Halo: Combat Evolved. That would include crouching, sprint
 _Ideally, I'd like this to be packaged for PC only at this point._
 
 
-## Project Game Justifications
+## Project Game-play Justifications
 
 ## Statement of Works
 
 ### Requirements
+*
 * 
+* 
+* 
+* 
+
 
 ### Expectations
 * 
+* 
+* 
+* 
+* 
+* 
+
 
 ### Assumptions
 * 
+* 
+* 
+* 
+* 
+* 
+
+
 
 ## Milestones
 
@@ -57,7 +75,7 @@ _Ideally, I'd like this to be packaged for PC only at this point._
 | Phase 2 - Continue working on it  | 15/04/2026 |
 | Phase 3 - Present document to client | 10/05/2026 |
 | Phase 4 - Client Acceptance | 17/05/2026 |
-| Phase 5  Begin work on prototype |
+| Phase 5 - Begin work on prototype | 17/05/2026 |
 | Phase 6 - Prototype presented to client | 07/06/2026 |
 
 
