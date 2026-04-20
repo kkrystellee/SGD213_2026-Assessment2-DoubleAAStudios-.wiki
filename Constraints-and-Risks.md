@@ -22,6 +22,9 @@ Maintain clear communication through Discord and hold regular meetings
 * Loss or corruption of files
 
 Back up project files using version control such as GitHub
+*Code conflicts or overwritten work due to improper version control usage
+
+Ensure regular commits and update team members and trello board
 * Performance issues
 
 Use University devices if required
@@ -31,6 +34,4 @@ Prioritise all core gameplay features the client expects before adding additiona
 * Miscommunication
 
 Ensure all team members understand their roles and responsibilities
-
-
 
