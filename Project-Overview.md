@@ -1,4 +1,5 @@
 # The Client
+text
 
 # The Team
 ### Double AA Studios
@@ -27,3 +28,12 @@
 
 ### Communication Channels
 Discord will be the primary tool for team communication including messaging, feedback and sharing progress. Client communication will be handled through  Outlook. 
+
+# Target Audience
+People who enjoy playing first person shooters (FPSs) that have a fast-paced PvE combat similar to DOOM, Quake, Halo 1 and Halo 2.
+
+
+- Teenagers and adults
+- Suited for both casual and competitive players
+- Compatible for people with low-end devices to increase accessibility
+- Enjoy stylised retro graphics that evoke the era of early 20th century videogames
