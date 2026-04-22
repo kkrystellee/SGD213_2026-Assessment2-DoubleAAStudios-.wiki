@@ -17,11 +17,11 @@
 ## Location
 * We are a development team working on the Sunshine Coast, Queensland, Australia.
 * Primarily meeting at UniSC Sunshine Coast Campus.
-
-## Communication Channels
-Discord will be the primary tool for team communication including messaging, feedback and sharing progress. Client communication will be handled through  Outlook. 
  
 ## Our Expertise 
 * Coding experience in C++, C#, Python and Java.
 * Animation experience 
 * Experience in working for clients towards specific game development goals 
+
+## Communication Channels
+Discord will be the primary tool for team communication including messaging, feedback and sharing progress. Client communication will be handled through  Outlook. 
