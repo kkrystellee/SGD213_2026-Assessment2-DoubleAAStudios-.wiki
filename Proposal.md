@@ -1,31 +1,31 @@
-## Project Name
-**Boomer FPS prototype**
+### Project Name
+Boomer FPS prototype
 
-## Description
+### Description
 A fast‑paced single‑player FPS built around adrenaline‑driven PvE combat. The game is designed as an open‑ended experience, giving minimal guidance while giving the player full control to experiment with different playstyles. Players can take advantage of high‑speed movement, switch between multiple unique weapons, and engage in constant combat against hostile NPCs across various levels.
 
-## Begin Date
+### Start Date
 Work will commence once we receive the client’s acceptance and feedback by 10/05/2026.
 
-## End Date
+### End Date
 The project will be completed and handed over to the client by 07/06/2026.
 
-## Communication
-Before commencing the project, we wanted to confirm some of the clients requirements and expectations to ensure the final product meets their needs. The communication between the studio and the client are as below:
+### Communication
+**Before commencing the project, we wanted to confirm some of the clients requirements and expectations to ensure the final product meets their needs. The communication between the studio and the client are shown below:**
 
-* Studio: I know you mentioned wanting the player character to be able to swap between two weapons. Would you be open to adding more weapons in the future that the player could collect or hold in their inventory?
+* We know you mentioned wanting the player character to be able to swap between two weapons. Would you be open to adding more weapons in the future that the player could collect or hold in their inventory?
 
 _We would like to eventually expand the weapon selection to 8 weapons at a later date. Although, we'd love to have the potential to expand that even further._
 
-* Studio: In addition to this, did you want the grenades to be apart of the gun system or a separate system with its own key binds.
+* In addition to this, did you want the grenades to be apart of the gun system or a separate system with its own key binds.
 
 _The grenade will have a dedicated input when throwing one._
 
-* Studio: We would also like to confirm whether you would like additional movement mechanics such as crouching, sprinting or jumping implemented?
+* We would also like to confirm whether you would like additional movement mechanics such as crouching, sprinting or jumping implemented?
 
 _Similar movements to Halo: Combat Evolved. That would include crouching, sprinting, and jumping._
 
-* Studio: Finally, we were hoping you could please confirm what platform you would like the FPS template to run on (PC, console, or phone)?
+* We were hoping you could please confirm what platform you would like the FPS template to run on (PC, console, or phone)?
 
 _Ideally, I'd like this to be packaged for PC only at this point._
 
