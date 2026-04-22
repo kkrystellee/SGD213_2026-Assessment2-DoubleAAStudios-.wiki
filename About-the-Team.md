@@ -9,9 +9,6 @@
 | Krystelle Maker | 1180272 | mdo004@student.usc.edu.au |
 | Mathew Oliver | 1191727 | k_m276@student.usc.edu.au |
 
-
-# A project by Double AA Studios development group:
-
 ## Our Ideals
 * Work collaboratively 
 * Provide and respond to constructive feedback
@@ -20,6 +17,9 @@
 ## Location
 * We are a development team working on the Sunshine Coast, Queensland, Australia.
 * Primarily meeting at UniSC Sunshine Coast Campus.
+
+## Communication Channels
+Discord will be the primary tool for team communication including messaging, feedback and sharing progress. Client communication will be handled through  Outlook. 
  
 ## Our Expertise 
 * Coding experience in C++, C#, Python and Java.
