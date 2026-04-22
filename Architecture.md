@@ -1,11 +1,6 @@
-## Summary
-
-## Architecture Consideration
-
-### Component (Single Responsibility)
+### Component
 
 ### Inheritance
 
 ### Interfaces
 
-### Game Architecture Choice
