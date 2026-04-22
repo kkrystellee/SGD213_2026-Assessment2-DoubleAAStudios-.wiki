@@ -8,7 +8,7 @@
 
 
 ## Architectural diagrams
-`Include a diagram of each and provide a brief description`
+`For each, include a diagram  (script names, variables, methods, relationships, etc.) and provide a brief description`
 
 ### Player Movement
 
