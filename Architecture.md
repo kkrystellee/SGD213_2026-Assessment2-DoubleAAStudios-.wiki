@@ -8,12 +8,15 @@ In the FPS project, components will be essential for creating every Game Object 
 ### Inheritance
 Inheritance is a fundamental concept in object-oriented programming (OOP). It allows a class (subclass) to derive variables and methods from another class (superclass) to add its own custom behaviour and extend additional functionality. In Unity, a example could be to create a base Movement script that can be inherited by the player and different enemy types. It avoids having to rewrite identicial or similar code and improves overall project readability and maintainability, especially in more large-scaled projects. 
 
-The FPS project will certainly utilise inheritance, as it is simply good practice when coding. It ensures that behaviour can be easily extendible, reduces code duplication, and saves time on development by preventing the need to edit multiple scripts whenever a new functionality is added or changed.
+The FPS project will certainly utilise inheritance, as it is simply good practice when coding. It ensures that behaviour can be easily extendible, reduces code duplication, and saves time on development by preventing the need to edit multiple scripts whenever anything is added or changed.
 
 ### Interface
+An interface acts as a contract for how objects behave. It defines a set of abstract methods and properties that don't have any logic, that when implemented by class, must be used. Interfaces are useful when different types of objects have similar interactions, but have different behaviours. For example, if we want objects in our game to take damage, we can create an IDamageable interface script (denoted by I at the beginning) to define a TakeDamage method. Any object that implements the IDamageable interface, whether its a crate, an explosive barrel, or an enemy, can be damaged.
 
+As for using interfaces, they could be used in the project to make it easy for weapons to damage different object types without needing to separate code for each one.
 
 ## Architectural diagrams
+
 `For each, include a diagram  (script names, variables, methods, relationships, etc.) and provide a brief description`
 
 ### Player Movement
