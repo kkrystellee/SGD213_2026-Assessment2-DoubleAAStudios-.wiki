@@ -19,8 +19,8 @@ The client wants the game to:
 | Name | Student ID | Email |
 | -------- | -------- | -------- | 
 | Alex Kozub | 1184541 | aak013@student.usc.edu.au |
-| Krystelle Maker | 1180272 | mdo004@student.usc.edu.au |
-| Mathew Oliver | 1191727 | k_m276@student.usc.edu.au |
+| Krystelle Maker | 1180272 | k_m276@student.usc.edu.au | 
+| Mathew Oliver | 1191727 | mdo004@student.usc.edu.au |
 
 ### Our Ideals
 * Work collaboratively 
