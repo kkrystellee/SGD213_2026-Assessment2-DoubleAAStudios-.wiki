@@ -29,6 +29,21 @@ _Similar movements to Halo: Combat Evolved. That would include crouching, sprint
 
 _Ideally, I'd like this to be packaged for PC only at this point._
 
+* For the AI movement, do you want the enemies to patrol a designated path or move to random points around the level?
+
+_I'd like the enemies to patrol between 2-5 points that can be moved to alter that path._
+
+* You mentioned that you wanted the FPS to be similar to Doom, Halo, and Quake. Do you see the visual style leaning more toward a stylised boomer‑shooter look, or something that more closely emulates retro graphics? 
+
+_Art style would 100% be very similar to those mentioned boomer shooters. Halo CE would be a big one!_
+
+* Do you have a proposed name for the game?
+
+_You're more than welcome to come up with a project name._
+
+* Do you plan to add any other throwable weapons besides the grenade? 
+
+_Ideally, we'd like to have a few grenades implemented in the future so having some architecture built to facilitate that would be fantastic! _
 
 ## Statement of Works
 ### Requirements
