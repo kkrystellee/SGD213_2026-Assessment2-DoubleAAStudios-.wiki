@@ -21,11 +21,14 @@ As for using interfaces, they could be used in the project to make it easy for w
 
 ### Player Movement
 
+The Player Movement interface has five classes including the PlayerInput class which control the players mechanics including movement,jumping and crouching. 
+![Player Movement](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/movement.png)
+
 ### Guns
 
 ### Grenade
 
-The grenade interface includes the main class of ThrowController which contains the Throw() method along with several fields that controls the grenade's behaviour such as damage and cooldowns.
+The Grenadeinterface includes the main class of ThrowController which contains the Throw() method along with several fields that controls the grenade's behaviour such as damage and cooldowns.
 ![Grenade](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/Grenade.png)
 
 ### AI Behaviour
