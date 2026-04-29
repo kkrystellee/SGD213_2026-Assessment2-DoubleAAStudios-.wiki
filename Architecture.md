@@ -25,7 +25,7 @@ As for using interfaces, they could be used in the project to make it easy for w
 
 ### Grenade
 
-The grenade interface includes the main class of ThrowController which has the throw method with many fields.
+The grenade interface includes the main class of ThrowController which contains the Throw() method along with several fields that controls the grenade's behaviour such as damage and cooldowns.
 ![Grenade](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/Grenade.png)
 
 ### AI Behaviour
