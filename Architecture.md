@@ -26,6 +26,8 @@ The Player Movement interface has five classes including the PlayerInput class w
 
 ### Guns
 
+The Guns interface...
+
 ### Grenade
 
 The Grenadeinterface includes the main class of ThrowController which contains the Throw() method along with several fields that controls the grenade's behaviour such as damage and cooldowns.
@@ -33,3 +35,4 @@ The Grenadeinterface includes the main class of ThrowController which contains t
 
 ### AI Behaviour
 
+The AI Behaviour interface...
