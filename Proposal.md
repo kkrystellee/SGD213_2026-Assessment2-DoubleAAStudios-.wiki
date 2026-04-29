@@ -43,7 +43,7 @@ _You're more than welcome to come up with a project name._
 
 * Do you plan to add any other throwable weapons besides the grenade? 
 
-_Ideally, we'd like to have a few grenades implemented in the future so having some architecture built to facilitate that would be fantastic! _
+_Ideally, we'd like to have a few grenades implemented in the future so having some architecture built to facilitate that would be fantastic!_
 
 ## Statement of Works
 ### Requirements
