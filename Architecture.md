@@ -20,9 +20,14 @@ Interfaces could be used in the project to make it easy for weapons to damage di
 `For each, include a diagram  (script names, variables, methods, relationships, etc.) and provide a brief description`
 
 ### Player Functionality
+text here
+
+![player scripts](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/Player_Scripts.png)
 
 ### AI Behaviour
 The AIStateController switches between the patrol and the detect player behaviours. These states are stored using enum variables, which is extensible for future behaviours, such as a chase or shoot state.
 
-![enemy scripts](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/AI_Behaviour_Scripts)
+<img src="https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/AI_Scripts" height="550">
+
+
 
