@@ -4,7 +4,7 @@ The constraints for the project have been listed below:
 * Game design must follow a similar style to Doom, Halo 1-2, Quake, or Duke Nukem-style FPS
 * Development must be completed within the allocated time frame 
 * Project is limited to a 3 person studio to design, develop and presentation of the game
-* Development is limited due to available hardware and assets
+* Development is limited due to available hardware, assets and skills
 
 
 ## Risk Identification and Risk Management 
@@ -22,7 +22,7 @@ Maintain clear communication through Discord and hold regular meetings
 * Loss or corruption of files
 
 Back up project files using version control such as GitHub
-*Code conflicts or overwritten work due to improper version control usage
+* Code conflicts or overwritten work due to improper version control usage
 
 Ensure regular commits and update team members and trello board
 * Performance issues
