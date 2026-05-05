@@ -18,7 +18,7 @@ The prototype will primarily follow a composition-over-inheritance design. Game 
 
 
 ### Player Functionality
-Includes scripts that will be attached to the player including different movement sets, a simple weapon system and a grenade.
+Includes scripts that will be attached to the player including different movement sets, a simple weapon system and a grenade. It also is planned to have usage in object pooling to reuse bullets for improved computational performance.
 
 ![player scripts](https://github.com/kkrystellee/SGD213_2026-Assessment2-DoubleAAStudios-/blob/main/wiki_images/Player_Scripts.png)
 
