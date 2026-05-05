@@ -45,33 +45,20 @@ _You're more than welcome to come up with a project name._
 
 _Ideally, we'd like to have a few grenades implemented in the future so having some architecture built to facilitate that would be fantastic!_
 
-## Statement of Works
 ### Requirements
-* A functional FPS prototype supplied to the client by the deadline (07/06/2026) 
-* Will be developed on Unity 2022.3 LTS
-* Player movemement with running and crouching
-* Weapon system with two guns that can be expanded later on
+* A functional FPS prototype delivered to the client by the deadline (07/06/2026)
+* Developed using Unity 2022.3 LTS
+* Player movement including running, jumping, and crouching
+* A weapon system with two guns, with potential for future expansion
 * A grenade with a dedicated button input
-* 
-
-* Full functional FPS template supplied to client by deadline (07/06/2026) using Unity 2022.3 LTS
-* Basic enemy Ais and player with movement and shooting mechanics
-* Shooting mechanics and weapon system that allows for 8 weapons with the option to expand later on
-* Style similar to Doom, Halo 1-2, Quake, or Duke Nukem-style FPS.
-* Dedicated grenade input 
-* Packaged for PC
-* Game will be designed with target audience in mind 
-* Client communication will be consistent and professional 
-* All assets used in the project will be royalty free or properly licensed 
-
 
 ### Expectations
-* Package for PC
-* Suitable for low hardware devices
-* Gameplay and style similar to boom-shooters
+* Packaged for PC
+* Optimised for lower-end hardware
+* Gameplay and style similar to classic boom-shooters
 * Suitable for teenagers and adults
-* Sound effects will be added
-* Will have a simple user interface (UI) for the health
+* Includes sound effects
+* A simple user interface (UI) for health
 
 ### Assumptions
 * Functionality and design will be at the description of the studio with input from client
