@@ -1,5 +1,5 @@
 ### Project Name
-Boomer FPS prototype
+Hyperstrike
 
 ### Description
 A fast‑paced single‑player FPS built around adrenaline‑driven PvE combat. The game is designed as an open‑ended experience, giving minimal guidance while giving the player full control to experiment with different playstyles. Players can take advantage of high‑speed movement, switch between multiple unique weapons, and engage in constant combat against hostile NPCs across various levels.
@@ -47,6 +47,13 @@ _Ideally, we'd like to have a few grenades implemented in the future so having s
 
 ## Statement of Works
 ### Requirements
+* A functional FPS prototype supplied to the client by the deadline (07/06/2026) 
+* Will be developed on Unity 2022.3 LTS
+* Player movemement with running and crouching
+* Weapon system with two guns that can be expanded later on
+* A grenade with a dedicated button input
+* 
+
 * Full functional FPS template supplied to client by deadline (07/06/2026) using Unity 2022.3 LTS
 * Basic enemy Ais and player with movement and shooting mechanics
 * Shooting mechanics and weapon system that allows for 8 weapons with the option to expand later on
@@ -59,13 +66,12 @@ _Ideally, we'd like to have a few grenades implemented in the future so having s
 
 
 ### Expectations
-* Game follows all client expectations 
-* Low hardware requirements 
+* Package for PC
+* Suitable for low hardware devices
+* Gameplay and style similar to boom-shooters
 * Suitable for teenagers and adults
 * Sound effects will be added
-* User interface (UI) will include health, ammo count and main pause menu
-* The game will be handed over with no bugs and run smoothly 
-
+* Will have a simple user interface (UI) for the health
 
 ### Assumptions
 * Functionality and design will be at the description of the studio with input from client
