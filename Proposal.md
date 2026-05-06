@@ -1,5 +1,5 @@
 ### Project Name
-Hyperstrike
+**Hyperstrike**
 
 ### Description
 A fast‑paced single‑player FPS built around adrenaline‑driven PvE combat. The game is designed as an open‑ended experience, giving minimal guidance while giving the player full control to experiment with different playstyles. Players can take advantage of high‑speed movement, switch between multiple unique weapons, and engage in constant combat against hostile NPCs across various levels.
@@ -44,6 +44,22 @@ _You're more than welcome to come up with a project name._
 * Do you plan to add any other throwable weapons besides the grenade? 
 
 _Ideally, we'd like to have a few grenades implemented in the future so having some architecture built to facilitate that would be fantastic!_
+
+*Would you like us to have weapon reloading in our game or at least make it a togglable option in the prototype. 
+
+_Yes I'm happy for a reloading mechanic to be implemented!_
+
+*Would you also like us to implement a health and damage system for the enemy so that they can take damage from bullets, and would you like us to implement this onto the player as well.  
+
+_Additionally, some health system to track how much damage each agent in the game takes would be great. There doesn't need to be any death system implemented. Just use some debug logs showing it triggering after damage is taken._
+
+*Do you have any recommended Key bindings for controls
+
+_Key bindings are up to you!_
+
+
+
+
 
 ### Requirements
 * A functional FPS prototype delivered to the client by the deadline (07/06/2026)
