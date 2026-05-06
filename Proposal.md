@@ -59,8 +59,6 @@ _Key bindings are up to you!_
 
 
 
-
-
 ### Requirements
 * A functional FPS prototype delivered to the client by the deadline (07/06/2026)
 * Developed using Unity 2022.3 LTS
