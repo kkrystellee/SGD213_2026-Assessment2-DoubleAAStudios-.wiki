@@ -35,3 +35,12 @@ Prioritise all core gameplay features the client expects before adding additiona
 
 Ensure all team members understand their roles and responsibilities
 
+* First time working in this team 
+
+Prioritise communication and set clear tasks for team members
+
+* Team members who have not used git hub previously
+
+Reduce scope and complete tasks early
+
+
